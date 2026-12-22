@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Тимофей (timbel) — создаю современные сайты с помощью ИИ.">
+  <title>timbel — портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Навигация -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#top" aria-label="На главную">
+        <span class="logo-mark" aria-hidden="true">t</span>
+        <span class="logo-text">timbel</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link" href="#about">Обо мне</a>
+        <a class="nav-link" href="#services">Что я делаю</a>
+        <a class="nav-link" href="#projects">Проекты</a>
+        <a class="nav-link nav-link--pill" href="#contact">Контакты</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb--1"></span>
+        <span class="orb orb--2"></span>
+        <span class="grid-dots"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <p class="eyebrow hero-animate">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Делаю сайты с помощью ИИ
+        </p>
+
+        <h1 class="hero-title hero-animate">
+          Привет, я Тимофей.
+          <span class="hero-title-muted">Создаю сайты, которые работают на вас.</span>
+        </h1>
+
+        <p class="hero-lead hero-animate">
+          Я использую искусственный интеллект, чтобы собирать современные,
+          быстрые и аккуратные сайты — от идеи до готового результата.
+        </p>
+
+        <div class="hero-actions hero-animate">
+          <a class="btn btn--primary" href="#projects">
+            Смотреть проекты
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn--ghost" href="#about">Узнать больше</a>
+        </div>
+
+        <div class="hero-meta hero-animate">
+          <div class="meta-item">
+            <span class="meta-label">Ник</span>
+            <span class="meta-value">timbel</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div class="meta-item">
+            <span class="meta-label">Фокус</span>
+            <span class="meta-value">Сайты с ИИ</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div class="meta-item">
+            <span class="meta-label">Подход</span>
+            <span class="meta-value">Быстро и современно</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="section" id="about">
+      <div class="container about-layout">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Обо мне</p>
+          <h2 class="section-title">Немного о том,<br>чем я занимаюсь.</h2>
+        </div>
+
+        <div class="about-content">
+          <p class="about-text">
+            Я Тимофей, также известный как <span class="text-accent">timbel</span>.
+            Делаю сайты с помощью ИИ — это позволяет находить красивые решения,
+            быстро воплощать идеи и создавать современные веб-страницы без лишнего шума.
+          </p>
+          <p class="about-text about-text--muted">
+            Для меня важны чистый дизайн, понятная структура и результат,
+            который приятно открыть и удобно использовать.
+          </p>
+
+          <div class="about-signature" aria-hidden="true">
+            <svg class="signature-mark" width="32" height="32" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3L13.8 8.2L19 10L13.8 11.8L12 17L10.2 11.8L5 10L10.2 8.2L12 3Z" fill="currentColor"/>
+              <path d="M18.5 14L19.35 16.15L21.5 17L19.35 17.85L18.5 20L17.65 17.85L15.5 17L17.65 16.15L18.5 14Z" fill="currentColor" opacity="0.55"/>
+            </svg>
+            <span>timbel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Что я делаю -->
+    <section class="section section--tinted" id="services">
+      <div class="container">
+        <div class="section-heading section-heading--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Что я делаю</p>
+            <h2 class="section-title">Сайты, созданные<br>с умом и вкусом.</h2>
+          </div>
+          <p class="section-note">Современные инструменты + внимание к деталям.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M4 7.5C4 5.84315 5.34315 4.5 7 4.5H17C18.6569 4.5 20 5.84315 20 7.5V16.5C20 18.1569 18.6569 19.5 17 19.5H7C5.34315 19.5 4 18.1569 4 16.5V7.5Z" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M4 9H20" stroke="currentColor" stroke-width="1.6"/>
+                <circle cx="7.25" cy="6.75" r="0.75" fill="currentColor"/>
+                <circle cx="9.75" cy="6.75" r="0.75" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Лендинги и сайты</h3>
+            <p class="card-text">Одностраничные и многостраничные сайты с чистым, современным дизайном и понятной структурой.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3V5M12 19V21M5 12H3M21 12H19M7.05 7.05L5.64 5.64M18.36 18.36L16.95 16.95M7.05 16.95L5.64 18.36M18.36 5.64L16.95 7.05" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Создание с помощью ИИ</h3>
+            <p class="card-text">Использую ИИ как инструмент, чтобы быстрее находить решения и превращать идеи в готовые страницы.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M7 8L3.5 12L7 16M17 8L20.5 12L17 16M13.5 6L10.5 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Аккуратная реализация</h3>
+            <p class="card-text">Адаптивная вёрстка, приятная типографика и внимание к мелочам, которые делают сайт цельным.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Проекты -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading section-heading--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Проекты</p>
+            <h2 class="section-title">Мои работы.</h2>
+          </div>
+          <p class="section-note">Пока здесь пусто — но ненадолго.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-card--placeholder">
+            <div class="project-preview">
+              <div class="project-preview-inner">
+                <div class="preview-ui" aria-hidden="true">
+                  <div class="preview-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="preview-body">
+                    <div class="preview-line preview-line--title"></div>
+                    <div class="preview-line"></div>
+                    <div class="preview-line preview-line--short"></div>
+                    <div class="preview-block"></div>
+                  </div>
+                </div>
+                <p class="preview-label">Скоро</p>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-tag">В разработке</p>
+              <h3 class="card-title">Первый проект появится здесь</h3>
+              <p class="card-text">Этот раздел ждёт будущие работы. Как только появится готовый проект, я добавлю его сюда.</p>
+            </div>
+          </article>
+
+          <article class="project-card project-card--ghost">
+            <div class="project-ghost-content">
+              <div class="ghost-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="card-title">Место для следующей идеи</h3>
+              <p class="card-text">Новый сайт, новый эксперимент, новый результат.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты / CTA -->
+    <section class="section section--cta" id="contact">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-bg" aria-hidden="true">
+            <span class="orb orb--cta"></span>
+          </div>
+          <div class="cta-content">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Контакты</p>
+            <h2 class="section-title">Давайте сделаем<br>что-то классное.</h2>
+            <p class="cta-text">
+              Контакты пока не указаны, но этот раздел уже готов.
+              Когда появятся способы связи, их можно будет добавить сюда.
+            </p>
+          </div>
+          <div class="cta-aside">
+            <div class="contact-placeholder">
+              <span class="contact-placeholder-label">Связь</span>
+              <span class="contact-placeholder-value">Скоро появится</span>
+            </div>
+            <p class="cta-sign">— timbel</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark logo-mark--sm" aria-hidden="true">t</span>
+        <span class="footer-name">timbel</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Тимофей. Сделано с вниманием к деталям.</p>
+      <a class="footer-top" href="#top" aria-label="Наверх">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 19V5M12 5L6 11M12 5L18 11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
